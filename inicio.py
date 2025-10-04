@@ -12,7 +12,7 @@ libros = [
         'autor': "George Orwell",
         'fecha_publicacion': "1949",
         'isbn': "00002",
-        'estado': 'Prestado ❌'
+        'estado': 'Disponible ✅'
     },
     {
         'titulo': "Don Quijote de la Mancha",
@@ -33,7 +33,7 @@ libros = [
         'autor': "Fiódor Dostoievski",
         'fecha_publicacion': "1866",
         'isbn': "00005",
-        'estado': 'Prestado ❌'
+        'estado': 'Disponible ✅'
     },
     {
         'titulo': "El gran Gatsby",
@@ -47,7 +47,7 @@ libros = [
         'autor': "Marcel Proust",
         'fecha_publicacion': "1913",
         'isbn': "00007",
-        'estado': 'Prestado ❌'
+        'estado': 'Disponible ✅'
     },
     {
         'titulo': "Ulises",
@@ -61,7 +61,7 @@ libros = [
         'autor': "Gustave Flaubert",
         'fecha_publicacion': "1857",
         'isbn': "00009",
-        'estado': 'Prestado ❌'
+        'estado': 'Disponible ✅'
     },
     {
         'titulo': "El proceso",
@@ -75,7 +75,7 @@ libros = [
         'autor': "Vladimir Nabokov",
         'fecha_publicacion': "1955",
         'isbn': "00011",
-        'estado': 'Prestado ❌'
+        'estado': 'Disponible ✅'
     },
     {
         'titulo': "Los hermanos Karamazov",
@@ -89,7 +89,7 @@ libros = [
         'autor': "León Tolstói",
         'fecha_publicacion': "1869",
         'isbn': "00013",
-        'estado': 'Prestado ❌'
+        'estado': 'Disponible ✅'
     },
     {
         'titulo': "El retrato de Dorian Gray",
@@ -103,7 +103,7 @@ libros = [
         'autor': "León Tolstói",
         'fecha_publicacion': "1877",
         'isbn': "00015",
-        'estado': 'Prestado ❌'
+        'estado': 'Disponible ✅'
     },
     {
         'titulo': "El viejo y el mar",
@@ -117,7 +117,7 @@ libros = [
         'autor': "Ray Bradbury",
         'fecha_publicacion': "1953",
         'isbn': "00017",
-        'estado': 'Prestado ❌'
+        'estado': 'Disponible ✅'
     },
     {
         'titulo': "Matar a un ruiseñor",
@@ -131,7 +131,7 @@ libros = [
         'autor': "J. R. R. Tolkien",
         'fecha_publicacion': "1954",
         'isbn': "00019",
-        'estado': 'Prestado ❌'
+        'estado': 'Disponible ✅'
     },
     {
         'titulo': "Cumbres borrascosas",
@@ -145,7 +145,7 @@ libros = [
         'autor': "Victor Hugo",
         'fecha_publicacion': "1862",
         'isbn': "00021",
-        'estado': 'Prestado ❌'
+        'estado': 'Disponible ✅'
     },
     {
         'titulo': "Drácula",
@@ -159,7 +159,7 @@ libros = [
         'autor': "Mary Shelley",
         'fecha_publicacion': "1818",
         'isbn': "00023",
-        'estado': 'Prestado ❌'
+        'estado': 'Disponible ✅'
     },
     {
         'titulo': "Moby Dick",
@@ -173,7 +173,7 @@ libros = [
         'autor': "J. D. Salinger",
         'fecha_publicacion': "1951",
         'isbn': "00025",
-        'estado': 'Prestado ❌'
+        'estado': 'Disponible ✅'
     },
     {
         'titulo': "Rebelión en la granja",
@@ -187,7 +187,7 @@ libros = [
         'autor': "Umberto Eco",
         'fecha_publicacion': "1980",
         'isbn': "00027",
-        'estado': 'Prestado ❌'
+        'estado': 'Disponible ✅'
     },
     {
         'titulo': "Rayuela",
@@ -201,7 +201,7 @@ libros = [
         'autor': "Carlos Ruiz Zafón",
         'fecha_publicacion': "2001",
         'isbn': "00029",
-        'estado': 'Prestado ❌'
+        'estado': 'Disponible ✅'
     },
     {
         'titulo': "Pedro Páramo",
@@ -211,3 +211,65 @@ libros = [
         'estado': 'Disponible ✅'
     }
 ] 
+
+def verMenu(): #muestra opciones del menu
+    print("\nMINIBIBLIOTECA")
+    print("1. Registrar Libro")
+    print("2. Ver todos los Libros")
+    print("0. Salir") 
+    
+#Opciones del menu    
+def registrar_libro():
+    global libros #llamamos la lista libros
+    print("Digite 0 si desea regresar al menu")
+    print("\n---------------------- \(._.\ )")
+    print("REGISTRO DE LIBROS\n")
+    
+    
+    titulo = input("titulo del libro: ").strip().lower() #strip(): quita espacios al principio y al final, lower(): convierte en minuscula
+    if titulo == "0":
+        return
+    if not titulo:
+        print("El titulo no puede estar vacio")
+        return
+        
+    autor = input("Autor del libro: ").strip().lower()
+    if not autor:
+        print("El autor no puede estar vacio")
+        return
+        
+    isbn = input("ISBN del libro: ").strip().lower()
+    if not isbn:
+        print("El ISBN no puede estar vacio")
+        return
+    
+    for l in libros: #Verifica si ya existe el libro a registrar
+        if l['isbn'] == isbn:
+            print(f"Ya existe un libro con el ISBN {isbn}")
+            return
+    
+    #Creacion de nuevo libro
+    nuevo_libro = { #diccionario, no una lista[] ya que los datos deben ingresarse de forma ordenada
+        'titulo': titulo,
+        'autor': autor,
+        'isbn': isbn,
+        'estado': 'Disponible ✅'     
+    }
+    
+    libros.append(nuevo_libro) #Agrega el diccionario nuevo_libro a la lista libros
+    print(f"{titulo} de {autor}, ISBN: {isbn}")
+    print("Registrado exitosamente")
+
+def ver_todos_libros():
+    '''print("\n---------------------- \(._.\ )")
+    print("TODOS LOS LIBROS\n")
+    
+    if not libros:
+        print("No hay libros registrados en la MINIBIBLIOTECA")
+        return
+    
+    for i, libro in enumerate(libros, 1):
+        print(f"{i}. {libro['titulo']} del autor {libro['autor']}")
+        print(f"ISBN: {libro['isbn']}     ---> {libro['estado']}\n")'''
+        
+    print(" ")
