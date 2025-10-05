@@ -5,224 +5,305 @@ libros = [
         'autor': "Gabriel García Márquez",
         'fecha_publicacion': "1967",
         'isbn': "00001",
-        'estado': 'Disponible ✅'
+        'estado': 'Prestado',
+        'socio_prestado': '7'
     },
     {
         'titulo': "1984",
         'autor': "George Orwell",
         'fecha_publicacion': "1949",
         'isbn': "00002",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Don Quijote de la Mancha",
         'autor': "Miguel de Cervantes",
         'fecha_publicacion': "1605",
         'isbn': "00003",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Orgullo y prejuicio",
         'autor': "Jane Austen",
         'fecha_publicacion': "1813",
         'isbn': "00004",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Crimen y castigo",
         'autor': "Fiódor Dostoievski",
         'fecha_publicacion': "1866",
         'isbn': "00005",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "El gran Gatsby",
         'autor': "F. Scott Fitzgerald",
         'fecha_publicacion': "1925",
         'isbn': "00006",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "En busca del tiempo perdido",
         'autor': "Marcel Proust",
         'fecha_publicacion': "1913",
         'isbn': "00007",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Ulises",
         'autor': "James Joyce",
         'fecha_publicacion': "1922",
         'isbn': "00008",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Madame Bovary",
         'autor': "Gustave Flaubert",
         'fecha_publicacion': "1857",
         'isbn': "00009",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "El proceso",
         'autor': "Franz Kafka",
         'fecha_publicacion': "1925",
         'isbn': "00010",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Lolita",
         'autor': "Vladimir Nabokov",
         'fecha_publicacion': "1955",
         'isbn': "00011",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Los hermanos Karamazov",
         'autor': "Fiódor Dostoievski",
         'fecha_publicacion': "1880",
         'isbn': "00012",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Guerra y paz",
         'autor': "León Tolstói",
         'fecha_publicacion': "1869",
         'isbn': "00013",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "El retrato de Dorian Gray",
         'autor': "Oscar Wilde",
         'fecha_publicacion': "1890",
         'isbn': "00014",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Ana Karenina",
         'autor': "León Tolstói",
         'fecha_publicacion': "1877",
         'isbn': "00015",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "El viejo y el mar",
         'autor': "Ernest Hemingway",
         'fecha_publicacion': "1952",
         'isbn': "00016",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Fahrenheit 451",
         'autor': "Ray Bradbury",
         'fecha_publicacion': "1953",
         'isbn': "00017",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Matar a un ruiseñor",
         'autor': "Harper Lee",
         'fecha_publicacion': "1960",
         'isbn': "00018",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "El señor de los anillos",
         'autor': "J. R. R. Tolkien",
         'fecha_publicacion': "1954",
         'isbn': "00019",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Cumbres borrascosas",
         'autor': "Emily Brontë",
         'fecha_publicacion': "1847",
         'isbn': "00020",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Los miserables",
         'autor': "Victor Hugo",
         'fecha_publicacion': "1862",
         'isbn': "00021",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Drácula",
         'autor': "Bram Stoker",
         'fecha_publicacion': "1897",
         'isbn': "00022",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Frankenstein",
         'autor': "Mary Shelley",
         'fecha_publicacion': "1818",
         'isbn': "00023",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Moby Dick",
         'autor': "Herman Melville",
         'fecha_publicacion': "1851",
         'isbn': "00024",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "El guardián entre el centeno",
         'autor': "J. D. Salinger",
         'fecha_publicacion': "1951",
         'isbn': "00025",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Rebelión en la granja",
         'autor': "George Orwell",
         'fecha_publicacion': "1945",
         'isbn': "00026",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "El nombre de la rosa",
         'autor': "Umberto Eco",
         'fecha_publicacion': "1980",
         'isbn': "00027",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Rayuela",
         'autor': "Julio Cortázar",
         'fecha_publicacion': "1963",
         'isbn': "00028",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "La sombra del viento",
         'autor': "Carlos Ruiz Zafón",
         'fecha_publicacion': "2001",
         'isbn': "00029",
-        'estado': 'Disponible ✅'
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     },
     {
         'titulo': "Pedro Páramo",
         'autor': "Juan Rulfo",
         'fecha_publicacion': "1955",
         'isbn': "00030",
-        'estado': 'Disponible ✅'
+        'estado': 'Prestado',
+        'socio_prestado': "1"
     }
-] 
+]
+
+socios = [
+    {
+        'nombre': 'Ana López Pérez',
+        'identificacion': "1",
+        'fecha': '2022-11-30',
+        'estado': 'Activo'
+    },
+    {
+        'nombre': 'Carlos Gomez',
+        'identificacion': '2',
+        'fecha': '2023-10-05',
+        'estado': 'Activo'
+    },
+    {
+        'nombre': 'Diana Palenque',
+        'identificacion': '3',
+        'fecha': '2023-07-18',
+        'estado': 'Activo'
+    },
+    {
+        'nombre': 'Mina Torres',
+        'identificacion': '4',
+        'fecha': '2023-09-01',
+        'estado': 'Eliminado 💀'
+    },
+    {
+        'nombre': 'Elsa Rozo',
+        'identificacion': '5',
+        'fecha': '2023-12-24',
+        'estado': 'Activo'
+    },
+    {
+        'nombre': 'Tony Diaz',
+        'identificacion': '6',
+        'fecha': '2023-04-30',
+        'estado': 'Activo'
+    },
+    {
+        'nombre': 'Felipe Herrera',
+        'identificacion': '7',
+        'fecha': '2023-10-20',
+        'estado': 'Activo'
+    }
+]
 
 def verMenu(): #muestra opciones del menu
     print("\nMINIBIBLIOTECA")
     print("1. Registrar Libro")
-    print("2. Ver todos los Libros")
+    print("2. Registrar un Socio")
+    print("3. Prestar Libro")
+    print("4. Devolver Libro")
+    print("5. Ver Libros Prestados")
+    print("6. Ver todos los Libros")
+    print("7. Ver todos los Socios")
     print("0. Salir") 
     
 #Opciones del menu    
 def registrar_libro():
     global libros #llamamos la lista libros
+    print("\n")
     print("Digite 0 si desea regresar al menu")
-    print("\n---------------------- \(._.\ )")
+    print("\r---------------------- \(._.\ )")
     print("REGISTRO DE LIBROS\n")
     
     
@@ -238,6 +319,11 @@ def registrar_libro():
         print("El autor no puede estar vacio")
         return
         
+    fecha = input("Fecha publicacion del libro: ").strip().lower()
+    if not fecha:
+        print("La fecha del libro no puede estar vacia")
+        return
+        
     isbn = input("ISBN del libro: ").strip().lower()
     if not isbn:
         print("El ISBN no puede estar vacio")
@@ -249,19 +335,167 @@ def registrar_libro():
             return
     
     #Creacion de nuevo libro
-    nuevo_libro = { #diccionario, no una lista[] ya que los datos deben ingresarse de forma ordenada
+    nuevo_libro = {
         'titulo': titulo,
         'autor': autor,
+        'fecha_publicacion': fecha,
         'isbn': isbn,
-        'estado': 'Disponible ✅'     
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
     }
     
     libros.append(nuevo_libro) #Agrega el diccionario nuevo_libro a la lista libros
-    print(f"{titulo} de {autor}, ISBN: {isbn}")
+    print(f"{titulo} de {autor}, fecha: {fecha} ISBN: {isbn}")
     print("Registrado exitosamente")
+    
+def registrar_socio():
+    global socios #llamamos la lista socios
+    print("\n")
+    print("Digite 0 si desea regresar al menu")
+    print("\r---------------------- \(._.\ )")
+    print("REGISTRO DE SOCIOS\n")
+    
+    
+    nombre = input("nombre completo: ").strip().lower() #strip(): quita espacios al principio y al final, lower(): convierte en minuscula
+    if nombre == "0":
+        return
+    if not nombre:
+        print("El nombre no puede estar vacio")
+        return
+    
+    identificacion = input("Numero de identificacion: ").strip().lower()
+    if not identificacion:
+        print("El numero de identificacion no puede estar vacio")
+        return
+        
+    fecha = input("fecha de nacimiento (DD/MM/AAAA): ").strip().lower()
+    if not fecha:
+        print("La fecha de nacimiento no puede estar vacio")
+        return
+    
+    for cc in socios: #Verifica si ya existe el socio a registrar
+        if cc['identificacion'] == identificacion:
+            print(f"Ya existe un socio con el documento de identificacion {identificacion}")
+            return
+    
+    #Creacion de nuevo socio
+    nuevo_socio = { 
+        'nombre': nombre,
+        'identificacion': identificacion,
+        'fecha': fecha,
+        'estado': 'Activo'      
+    }
+    
+    socios.append(nuevo_socio) #Agrega el diccionario nuevo_socio a la lista socios
+    print(f"{nombre} con documento de identificacion {identificacion} registrado el {fecha}")
+    print("Creado exitosamente")
+    
+def prestar_libro():
+    global libros
+    global socios
+    print("\n")
+    print("Digite 0 si desea regresar al menu")
+    print("\r---------------------- \(._.\ )")
+    print("PRESTAMO DE LIBROS\n")
+    
+    prestamo = input("Ingrese el ISBN del titulo a solicitar: ").strip().lower()
+    if prestamo == "0":
+        return
+    if not prestamo:
+        print("El ISBN no puede estar vacio")
+        return
+    
+    for l in libros: #Verifica si existe el ISBN en la lista libros
+        if l['isbn'] == prestamo and l['estado'] == "Disponible ✅":
+            print(f"Libro {l['titulo']} disponible para prestamo")
+            
+            opcion = input(f"\nSolicitar prestamos (s/n): ").strip().lower() #Confirmacion del prestamo
+            if opcion in ("s", "si", "sí"):
+                prestadoA = input("Ingrese el documento del socio que solicita el libro: ").strip().lower()
+                
+                if not prestadoA:
+                    print("Debe estar inscrito para solicitar libros prestados.")
+                    inscribir = input("Desea inscribirse a la red de socios de MINIBIBLIOTECA? (s/n): ").strip().lower()
+                    
+                    if inscribir in ("s", "si", "sí"):
+                        registrar_socio() #Funcion registrar nuevo socio
+                    return # <--Cualquier otra respuesta 
+                
+                for s in socios: #Validacion si el solicitante es socio activo para el prestamo
+                    if s['identificacion'].lower() == prestadoA:
+                        l['estado'] = 'Prestado'
+                        l['socio_prestado'] = prestadoA
+                        print(f"Libro {l['titulo']} del autor {l['autor']}, ISBN {l['isbn']} prestado correctamente")
+                        return
+                    
+                # Si no existe el socio, da la opcion de registrarse 
+                print(f"El documento de identificacion {prestadoA} no esta asociado a ningun socio existente")
+                inscribir = input("Desea inscribirse a la red de socios de MINIBIBLIOTECA? (s/n): ").strip().lower()
+                
+                if inscribir in ("s", "si", "sí"):
+                    registrar_socio()
+                return
+            
+            return
+            
+        if l['isbn'] == prestamo and l['estado'] == "Prestado":
+            print(f"El libro {l['titulo']} actualmente se encuentra en prestamo")
+            return
+
+    print(f"El ISBN {prestamo} no esta disponible aun en la MINIBIBLIOTECA")
+    return
+    
+def devolver_libro():
+    global libros
+    global socios
+    print("\n")
+    print("Digite 0 si desea regresar al menu")
+    print("\r---------------------- \(._.\ )")
+    print("PRESTAMO DE LIBROS\n")
+    
+    devolver = input("Ingrese el ISBN del libro en prestamo a devolver: ").strip().lower()
+    if devolver == "0":
+        return    
+    if not devolver:
+        print("El ISBN no puede estar vacio")
+        return
+    
+    for l in libros:
+        if l['isbn'] == devolver and l['estado'] == "Disponible ✅":
+            print(f"{l['titulo']} del autor {l['autor']}, ISBN {l['isbn']} no se encuentra en prestamo para devolución")
+            return
+    
+        if l['isbn'] == devolver and l['estado'] == "Prestado":
+            print(f"Devolución del titulo {l['titulo']} del autor {l['autor']}, ISBN {l['isbn']} realizado correctamente")
+            l['estado'] = "Disponible ✅"
+            l['socio_prestado'] = None
+            return            
+        
+    print(f"El ISBN {devolver} no existe en la base de datos de la MINIBIBLIOTECA")
+    return
+
+
+def libros_prestados():
+    print("\n")
+    print("\r---------------------- \(._.\ )")
+    print("LIBROS PRESTADOS\n")
+
+    prestados = False
+
+    for l in libros:
+        if l["estado"] == 'Prestado':
+            print(f"{l['titulo']} del autor {l['autor']}")
+            print(f"ISBN: {l['isbn']}     ---> {l['estado']}\n")
+            prestados = True
+
+    if not prestados:
+        print("No hay libros prestados en este momento.")
+
+
 
 def ver_todos_libros():
-    '''print("\n---------------------- \(._.\ )")
+    print("\n")
+    print("\r---------------------- \(._.\ )")
     print("TODOS LOS LIBROS\n")
     
     if not libros:
@@ -270,6 +504,47 @@ def ver_todos_libros():
     
     for i, libro in enumerate(libros, 1):
         print(f"{i}. {libro['titulo']} del autor {libro['autor']}")
-        print(f"ISBN: {libro['isbn']}     ---> {libro['estado']}\n")'''
+        print(f"ISBN: {libro['isbn']}     ---> {libro['estado']}\n")
+    
+def ver_todos_socios():
+    print("\n")
+    print("\r---------------------- \(._.\ )")
+    print("TODOS LOS SOCIOS\n")
+    
+    if not socios:
+        print("No hay socios registrados en la MINIBIBLIOTECA")
+        return
+    
+    for i, socio in enumerate(socios, 1):
+        print(f"{i}. {socio['nombre']}, identificacion: {socio['identificacion']}")
+        print(f"estado: {socio['estado']}\n")   
+
+
+def main(): #funcion principal, estructura
+    while True:
+        verMenu()
+        opcion = input("Digite la opcion (0 - 7): ").strip()
+        #.strip() para quitar espacios y devolver un String
         
-    print(" ")
+        match opcion:
+            case '1':    
+                registrar_libro()
+            case '2':    
+                registrar_socio()
+            case '3':    
+                prestar_libro()
+            case '4':    
+                devolver_libro()
+            case '5':    
+                libros_prestados()
+            case '6':    
+                ver_todos_libros()
+            case '7':    
+                ver_todos_socios()
+            case '0':    
+                print("Gracias por usar MINIBIBLIOTECA")
+                print("Hasta pronto 🧑🏼‍🏫")
+            case _:    
+                print("Opccion invalida, digite una opcion valida (0 - 7)")
+        
+main()
