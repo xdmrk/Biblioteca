@@ -296,6 +296,7 @@ def verMenu(): #muestra opciones del menu
     print("5. Ver Libros Prestados")
     print("6. Ver todos los Libros")
     print("7. Ver todos los Socios")
+    print("8. Buscar Libro")
     print("0. Salir") 
     
 #Opciones del menu    
@@ -519,11 +520,18 @@ def ver_todos_socios():
         print(f"{i}. {socio['nombre']}, identificacion: {socio['identificacion']}")
         print(f"estado: {socio['estado']}\n")   
 
+def buscar_libro():
+    termino = input("Titulo o autor a buscar: ").strip().lower()
+    if not termino: print("Vacio"); return
+    res = [l for l in libros if termino in l['titulo'].lower() or termino in l['autor'].lower()]
+    if not res: print("No encontrado"); return
+    for l in res: print(f"{l['titulo']} - {l['autor']} - ISBN {l['isbn']} - {l['estado']}")
+
 
 def main(): #funcion principal, estructura
     while True:
         verMenu()
-        opcion = input("Digite la opcion (0 - 7): ").strip()
+        opcion = input("Digite la opcion (0 - 8): ").strip()
         #.strip() para quitar espacios y devolver un String
         
         match opcion:
@@ -541,6 +549,8 @@ def main(): #funcion principal, estructura
                 ver_todos_libros()
             case '7':    
                 ver_todos_socios()
+            case '8': 
+                buscar_libro()
             case '0':    
                 print("Gracias por usar MINIBIBLIOTECA")
                 print("Hasta pronto 🧑🏼‍🏫")
