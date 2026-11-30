@@ -298,6 +298,9 @@ def verMenu(): #muestra opciones del menu
     print("7. Ver todos los Socios")
     print("8. Buscar Libro")
     print("9. Ver Libros Disponibles")
+    print("10. Eliminar Libro")
+    print("11. Modificar Socio")
+    print("12. Historial Socio")
     print("0. Salir") 
     
 #Opciones del menu    
@@ -536,6 +539,31 @@ def ver_disponibles():
         print(f"{i}. {libro['titulo']} del autor {libro['autor']}")
         print(f"ISBN: {libro['isbn']}     ---> {libro['estado']}\n")
 
+def historial_socio():
+    print("\nDigite 0 si desea regresar al menu")
+    print("HISTORIAL DE PRESTAMOS POR SOCIO\n")
+    ident = input("Ingrese la identificacion del socio: ").strip()
+    if ident == "0": return
+    if not ident:
+        print("La identificacion no puede estar vacia"); return
+    
+    socio_encontrado = False
+    for s in socios:
+        if s['identificacion'] == ident:
+            socio_encontrado = True
+            print(f"Libros prestados a {s['nombre']}:\n")
+            break
+            
+    if not socio_encontrado:
+        print(f"No existe un socio con la identificacion {ident}"); return
+        
+    prestados = [l for l in libros if l['socio_prestado'] == ident]
+    if not prestados:
+        print("Este socio no tiene libros prestados actualmente."); return
+        
+    for i, l in enumerate(prestados, 1):
+        print(f"{i}. {l['titulo']} (ISBN: {l['isbn']})")
+
 def main(): #funcion principal, estructura
     while True:
         verMenu()
@@ -561,6 +589,12 @@ def main(): #funcion principal, estructura
                 buscar_libro()
             case '9': 
                 ver_disponibles()
+            case '10':    
+                eliminar_libro()
+            case '11':    
+                modificar_socio()
+            case '12':    
+                historial_socio()
                 
             case '0':    
                 print("Gracias por usar MINIBIBLIOTECA")
