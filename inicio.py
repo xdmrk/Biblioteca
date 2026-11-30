@@ -1,6 +1,30 @@
 # Lista de diccionarios
 libros = [
     {
+        'titulo': "La casa de los espíritus",
+        'autor': "Isabel Allende",
+        'fecha_publicacion': "1982",
+        'isbn': "00031",
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
+    },
+    {
+        'titulo': "Crónica de una muerte anunciada",
+        'autor': "Gabriel García Márquez",
+        'fecha_publicacion': "1981",
+        'isbn': "00032",
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
+    },
+    {
+        'titulo': "El túnel",
+        'autor': "Ernesto Sabato",
+        'fecha_publicacion': "1948",
+        'isbn': "00033",
+        'estado': 'Disponible ✅',
+        'socio_prestado': None
+    },
+    {
         'titulo': "Cien años de soledad",
         'autor': "Gabriel García Márquez",
         'fecha_publicacion': "1967",
@@ -243,6 +267,24 @@ libros = [
 ]
 
 socios = [
+    {
+        'nombre': 'Laura Martínez',
+        'identificacion': '8',
+        'fecha': '2024-01-15',
+        'estado': 'Activo'
+    },
+    {
+        'nombre': 'Pedro Ramírez',
+        'identificacion': '9',
+        'fecha': '2024-02-20',
+        'estado': 'Activo'
+    },
+    {
+        'nombre': 'Sofía Castro',
+        'identificacion': '10',
+        'fecha': '2024-03-10',
+        'estado': 'Activo'
+    },
     {
         'nombre': 'Ana López Pérez',
         'identificacion': "1",
