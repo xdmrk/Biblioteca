@@ -297,6 +297,7 @@ def verMenu(): #muestra opciones del menu
     print("6. Ver todos los Libros")
     print("7. Ver todos los Socios")
     print("8. Buscar Libro")
+    print("9. Ver Libros Disponibles")
     print("0. Salir") 
     
 #Opciones del menu    
@@ -475,7 +476,6 @@ def devolver_libro():
     print(f"El ISBN {devolver} no existe en la base de datos de la MINIBIBLIOTECA")
     return
 
-
 def libros_prestados():
     print("\n")
     print("\r---------------------- \(._.\ )")
@@ -491,8 +491,6 @@ def libros_prestados():
 
     if not prestados:
         print("No hay libros prestados en este momento.")
-
-
 
 def ver_todos_libros():
     print("\n")
@@ -527,6 +525,16 @@ def buscar_libro():
     if not res: print("No encontrado"); return
     for l in res: print(f"{l['titulo']} - {l['autor']} - ISBN {l['isbn']} - {l['estado']}")
 
+def ver_disponibles():
+    print("\nDigite 0 si desea regresar al menu")
+    print("LIBROS DISPONIBLES\n")
+    disponibles = [l for l in libros if l['estado'] == 'Disponible']
+    if not disponibles:
+        print("No hay libros disponibles en este momento."); return
+    print(f"Hay {len(disponibles)} libro(s) disponible(s):\n")
+    for i, libro in enumerate(disponibles, 1):
+        print(f"{i}. {libro['titulo']} del autor {libro['autor']}")
+        print(f"ISBN: {libro['isbn']}     ---> {libro['estado']}\n")
 
 def main(): #funcion principal, estructura
     while True:
@@ -551,6 +559,8 @@ def main(): #funcion principal, estructura
                 ver_todos_socios()
             case '8': 
                 buscar_libro()
+            case '9': 
+                ver_disponibles()
             case '0':    
                 print("Gracias por usar MINIBIBLIOTECA")
                 print("Hasta pronto 🧑🏼‍🏫")
