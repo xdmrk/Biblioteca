@@ -298,6 +298,8 @@ def verMenu(): #muestra opciones del menu
     print("7. Ver todos los Socios")
     print("8. Buscar Libro")
     print("9. Ver Libros Disponibles")
+    print("10. Eliminar Libro")
+    print("11. Modificar Socio")
     print("0. Salir") 
     
 #Opciones del menu    
@@ -536,10 +538,45 @@ def ver_disponibles():
         print(f"{i}. {libro['titulo']} del autor {libro['autor']}")
         print(f"ISBN: {libro['isbn']}     ---> {libro['estado']}\n")
 
+def eliminar_libro():
+    print("\nDigite 0 si desea regresar al menu")
+    print("ELIMINAR LIBRO\n")
+    isbn = input("Ingrese el ISBN del libro a eliminar: ").strip()
+    if isbn == "0": return
+    if not isbn:
+        print("El ISBN no puede estar vacio"); return
+    for l in libros:
+        if l['isbn'] == isbn:
+            if l['estado'] == 'Prestado':
+                print(f"No se puede eliminar '{l['titulo']}' porque esta prestado"); return
+            libros.remove(l)
+            print(f"Libro '{l['titulo']}' eliminado correctamente"); return
+    print(f"No existe un libro con el ISBN {isbn}")
+
+def modificar_socio():
+    print("\nDigite 0 si desea regresar al menu")
+    print("MODIFICAR SOCIO\n")
+    ident = input("Ingrese la identificacion del socio a modificar: ").strip()
+    if ident == "0": return
+    if not ident:
+        print("La identificacion no puede estar vacia"); return
+    for s in socios:
+        if s['identificacion'] == ident:
+            print(f"Socio encontrado: {s['nombre']}")
+            nuevo_nombre = input("Nuevo nombre (deje vacio para no cambiar): ").strip()
+            nueva_fecha = input("Nueva fecha (deje vacio para no cambiar): ").strip()
+            if nuevo_nombre:
+                s['nombre'] = nuevo_nombre
+            if nueva_fecha:
+                s['fecha'] = nueva_fecha
+            print("Datos del socio actualizados correctamente")
+            return
+    print(f"No existe un socio con la identificacion {ident}")
+
 def main(): #funcion principal, estructura
     while True:
         verMenu()
-        opcion = input("Digite la opcion (0 - 8): ").strip()
+        opcion = input("Digite la opcion (0 - 11): ").strip()
         #.strip() para quitar espacios y devolver un String
         
         match opcion:
@@ -561,7 +598,11 @@ def main(): #funcion principal, estructura
                 buscar_libro()
             case '9': 
                 ver_disponibles()
-                
+            case '10': 
+                eliminar_libro()
+            case '11': 
+                modificar_socio()
+
             case '0':    
                 print("Gracias por usar MINIBIBLIOTECA")
                 print("Hasta pronto 🧑🏼‍🏫")
