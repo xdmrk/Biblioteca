@@ -561,6 +561,7 @@ def main(): #funcion principal, estructura
                 buscar_libro()
             case '9': 
                 ver_disponibles()
+                
             case '0':    
                 print("Gracias por usar MINIBIBLIOTECA")
                 print("Hasta pronto 🧑🏼‍🏫")
